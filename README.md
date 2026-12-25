@@ -43,13 +43,15 @@ If you're a **Cloud Engineer**, **SRE**, or **DevOps** wizard and want to share 
 | push_swap        | 84    |       | 60h   | Sorting with minimal stack operations            |
 | minitalk         | 105   | Yes   | 50h   | Client-server via UNIX signals                   |
 | minishell        | 100   |       | 210h  | Full shell with pipes, redirections, env         |
-| Philosophers     | 100   |       | 70h   | Threads & mutexes deadlock prevention        |
+| Philosophers     | 100   |       | 70h   | Threads & mutexes deadlock prevention            |
 | cub3D            | 108   | Yes   | 280h  | Raycasting engine (Wolfenstein-style)            |
 | NetPractice      | 100   |       | 50h   | IP routing & subnetting exercises                |
-| CPP 00–04        | 100/100/80/100/80 |    | ~70h  | OOP, inheritance, polymorphism in C++            |
-| CPP 05           | 100   |       | 25h   | Exceptions & error handling                      |
+| CPP 00–04        | 100/100/80/100/80 |       | 70h  | OOP, inheritance, polymorphism in C++    |
+| CPP 05-09        | 100/100/100/100/98 |       | 140h   | Exceptions, casting, templates, containers, iterators |
+| ft_irc           | 100   |       | 175h  | Creating an IRC server                           |
+| inception        | 100   |       | 150h  | Docker (Compose), SysAdmin, NGNIX, WordPress, DB |
 
-Core in progress → next: CPP 06–09, Inception, ft_irc, etc.
+Core in progress → next: ft_transcendence, final exam, ft_resume.
 
 ---
 ### Badges & Certifications 🏅
